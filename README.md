@@ -4,44 +4,44 @@
 
 ---
 
-## ✨ Features
+## Features
 
-- **🌐 Global Hotkey Activation**: Instant overlay activation anywhere in Windows using **`Ctrl + Alt + W`** (conflict-free on all systems including HP Diagnostics and Windows native shortcuts).
-- **📌 Top Quick Launch Mini Bar**:
+- * Global Hotkey Activation**: Instant overlay activation anywhere in Windows using **`Ctrl + Alt + W`** (conflict-free on all systems including HP Diagnostics and Windows native shortcuts).
+- * Top Quick Launch Mini Bar**:
   - A sleek Windows 11 rounded pill widget docked at the top center of your screen.
   - Allows one-click snipping with mouse, or can be minimized to the system tray (`✕`).
-- **🎯 Full-Screen Snipping Overlay**:
+- * Full-Screen Snipping Overlay**:
   - Multi-monitor virtual desktop support.
   - Smooth translucent dimming mask with crosshair cursor.
   - Rubber-band selection box with real-time `W × H px` dimension badges and accent corner handles.
-- **🚀 Floating Windows 11 Fluent Toolbar**:
+- * Floating Windows 11 Fluent Toolbar**:
   - Automatically pops up adjacent or directly underneath the cropped selection box.
   - Smart viewport boundary detection (avoids off-screen clipping).
-- **📋 [ Copy Text ] (OCR)**:
+- * [ Copy Text ] (OCR)**:
   - Powered by **Windows 11 Native OCR** (`Windows.Media.Ocr.OcrEngine`) via an async non-blocking bridge.
   - Sub-second execution (~0.8s), zero required downloads, works out-of-the-box on Windows 10/11.
   - Optional `pytesseract` fallback support.
   - Copies recognized text directly to the Windows Clipboard with a toast notification.
-- **🌐 [ Translate ]**:
+- * [ Translate ]**:
   - Automatically extracts text from the cropped area and opens Google Translate (`https://translate.google.com/`) in your default web browser with auto-detection.
-- **🔍 [ Search with Google ]**:
+- * [ Search with Google ]**:
   - If text is present, queries Google Search with the extracted text query.
   - If visual-only, seamlessly invokes Google Lens image search.
-- **📷 [ Google Lens ]**:
+- * [ Google Lens ]**:
   - Directly uploads the cropped screen region to Google Lens (`https://lens.google.com/v3/upload`).
   - Resolves the 303 redirect and opens the interactive Google Lens results page in your default browser.
-- **💾 [ Save ]**:
+- * [ Save ]**:
   - One-click export to PNG/JPEG file.
-- **🔔 Windows 11 Fluent Toast Notifications**:
+- * Windows 11 Fluent Toast Notifications**:
   - Elegant non-intrusive floating toasts confirming clipboard copy and web actions.
-- **📌 Windows System Tray Integration**:
+- * Windows System Tray Integration**:
   - Multi-resolution Windows native icon (`winlens.ico`: 16, 20, 24, 32, 48, 64, 128, 256 px).
   - Explicit Windows `AppUserModelID` registration.
   - Right-click menu for quick snipping, toggling Quick Launch Bar, opening Google Lens, and exiting.
 
 ---
 
-## 🛠️ Architecture
+## Architecture
 
 ```
 WinLens/
@@ -71,7 +71,7 @@ WinLens/
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### 1. Requirements
 - **OS**: Windows 10 / Windows 11 (64-bit)
@@ -95,7 +95,7 @@ You will see:
 
 ---
 
-## ⌨️ Shortcuts & Controls
+## Shortcuts & Controls
 
 | Shortcut / Action | Function |
 | :--- | :--- |
